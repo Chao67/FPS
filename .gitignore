@@ -1,0 +1,19 @@
+# Unreal Engine generated folders (rebuilt automatically)
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+*.xcworkspace/
+*.xcodeproj/
+*.sln
+*.suo
+.vs/
+.vscode/
+
+# backups and OS clutter
+*.bak
+*.bak_*
+.DS_Store
+
+# Content/ (maps, meshes, materials, ~12 GB) is not in this repo; see README
+Content/
